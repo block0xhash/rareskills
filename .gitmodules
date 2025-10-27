@@ -1,0 +1,3 @@
+[submodule "purchase-nft-with-erc20-tokens/lib/forge-std"]
+	path = purchase-nft-with-erc20-tokens/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
